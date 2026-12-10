@@ -1108,7 +1108,7 @@ fun DarkMazeGame(inputHandler: GameInputHandler) {
                                     1f to Color(0xF5000000)
                                 ),
                                 center = playerCenter,
-                                radius = cellW * 3.5f
+                                radius = cellW * 4.5f
                             )
                         )
 
