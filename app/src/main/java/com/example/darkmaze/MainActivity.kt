@@ -270,7 +270,7 @@ fun DarkMazeGame(inputHandler: GameInputHandler) {
     // 스테이지 시작
     // =================================
 
-    fun i(): Int = 40
+    fun i(): Int = 60
 
     fun startStage(stage: Int) {
 
@@ -281,7 +281,7 @@ fun DarkMazeGame(inputHandler: GameInputHandler) {
 
         hasKey = false
 
-        timeLeft = if (stage == 1) 20 else i()
+        timeLeft = if (stage == 1) 30 else i()
 
         gameState = "PLAYING"
 
@@ -303,7 +303,7 @@ fun DarkMazeGame(inputHandler: GameInputHandler) {
         playerY = 1
 
         hasKey = false
-        timeLeft = 20
+        timeLeft = 30
 
         gameState = "HOME"
 
